@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Marzia Begum Joli - AI Engineer and Backend Developer">
+  <meta name="theme-color" content="#f7f5ff">
+  <title>Marzia Begum Joli | AI Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+<div class="page-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">MJ<span>✦</span></div>
+      <h2>Marzia Begum Joli</h2>
+      <p>AI Developer</p>
+    </div>
+
+    <nav class="side-nav">
+      <a href="#home" class="nav-link active"><i data-lucide="house"></i>Home</a>
+      <a href="#about" class="nav-link"><i data-lucide="user-round"></i>About</a>
+      <a href="#skills" class="nav-link"><i data-lucide="code-xml"></i>Skills</a>
+      <a href="#services" class="nav-link"><i data-lucide="layout-grid"></i>Services</a>
+      <a href="#projects" class="nav-link"><i data-lucide="folder"></i>Projects</a>
+      <a href="#reviews" class="nav-link"><i data-lucide="star"></i>Reviews</a>
+      <a href="#contact" class="nav-link"><i data-lucide="mail"></i>Contact</a>
+    </nav>
+
+
+    <div class="sidebar-stats">
+      <h3><i data-lucide="chart-no-axes-column-increasing"></i>At a Glance</h3>
+      <div><span>Featured Projects</span><strong>3</strong></div>
+      <div><span>AI APIs Used</span><strong>2</strong></div>
+      <div><span>Team Project</span><strong>6 members</strong></div>
+      <div><span>Based in</span><strong>Dhaka</strong></div>
+    </div>
+
+    <div class="sidebar-specialties">
+      <h3><i data-lucide="star"></i>Specialties</h3>
+      <div class="tags">
+        <span>AI Chatbots</span>
+        <span>Business Automation</span>
+        <span>FastAPI</span>
+        <span>REST APIs</span>
+        <span>Gemini API</span>
+        <span>Groq API</span>
+        <span>SQLite</span>
+        <span>n8n</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+        <header class="topbar">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i data-lucide="sun"></i>
+      </button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <span class="hero-label"><i data-lucide="sparkles"></i> AI Developer</span>
+        <p class="hello-text">Hello, I'm</p>
+        <h1>Marzia Begum Joli</h1>
+        <h2>AI Engineer &amp; Backend Developer</h2>
+        <p class="hero-description">
+          Building smart solutions with Python, FastAPI
+          and the power of AI.
+        </p>
+
+        
+<div class="hero-buttons">
+  <a href="#projects" class="btn btn-primary">
+    Explore My Work <i data-lucide="arrow-right"></i>
+  </a>
+
+  <a href="#contact" class="btn btn-outline">
+    <i data-lucide="mail"></i> Get in Touch
+  </a>
+
+  <a href="./Marzia_Begum_Joli_CV.pdf"
+   class="btn btn-outline"
+   download="Marzia_Begum_Joli_CV.pdf">
+  <i data-lucide="download"></i> Download CV
+</a>
+</div>
+
+      </div>
+
+                  <div class="hero-visual">
+        <div class="portrait-decoration"></div>
+
+        <div class="portrait-3d" id="portrait3d">
+          <div class="portrait-bg"></div>
+          <img src="profile.jpg" alt="Marzia Begum Joli" class="portrait-img">
+          <small class="portrait-label">AI ENGINEER</small>
+        </div>
+
+        <span class="floating-star star-one">✦</span>
+        <span class="floating-star star-two">✧</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section content-section" id="about">
+      <div class="section-heading">
+        <span></span>
+        <div><h2>About Me</h2><p>Get to know me better</p></div>
+      </div>
+
+      <div class="about-card">
+        <h3>Turning ideas into intelligent solutions.</h3>
+        <p>
+          I'm Marzia Begum Joli, an AI Engineer and Backend Developer
+          passionate about building intelligent applications,
+          AI-powered chatbots, backend systems and business automation
+          solutions.
+        </p>
+        <p>
+          I enjoy solving real-world problems through Python,
+          modern APIs and practical AI technologies.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section content-section" id="skills">
+      <div class="section-heading">
+        <span></span>
+        <div><h2>My Technical Skills</h2><p>Technologies I work with</p></div>
+      </div>
+      <div class="skill-grid" id="skillGrid"></div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section content-section" id="services">
+      <div class="section-heading">
+        <span></span>
+        <div><h2>My Key Services</h2><p>What I can do for you</p></div>
+      </div>
+      <div class="service-grid" id="serviceGrid"></div>
+      <a href="#contact" class="btn btn-primary view-services">
+        Let's Work Together <i data-lucide="arrow-right"></i>
+      </a>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section content-section" id="projects">
+      <div class="section-heading">
+        <span></span>
+        <div><h2>Featured Projects</h2><p>Explore my recent work and innovations</p></div>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+        <!-- REVIEWS -->
+    <section class="section content-section" id="reviews">
+      <div class="section-heading">
+        <span></span>
+        <div><h2>Reviews &amp; Feedback</h2><p>Tried one of my projects? Share your rating and feedback.</p></div>
+      </div>
+
+      <div class="reviews-layout">
+
+        <form class="review-form" id="reviewForm">
+          <h3>Leave a review</h3>
+          <p class="review-sub">Rate a project and share what you think.</p>
+
+          <label for="reviewName">Your name</label>
+          <input type="text" id="reviewName" placeholder="e.g. Rahim" maxlength="40" autocomplete="off">
+
+          <label for="reviewProject">Project</label>
+          <select id="reviewProject"></select>
+
+          <label>Rating</label>
+          <div class="star-rating" id="starRating">
+            <button type="button" data-value="1" aria-label="1 star">★</button>
+            <button type="button" data-value="2" aria-label="2 stars">★</button>
+            <button type="button" data-value="3" aria-label="3 stars">★</button>
+            <button type="button" data-value="4" aria-label="4 stars">★</button>
+            <button type="button" data-value="5" aria-label="5 stars">★</button>
+          </div>
+
+          <label for="reviewText">Your feedback</label>
+          <textarea id="reviewText" rows="4" maxlength="500" placeholder="What did you like? What can be better?"></textarea>
+
+          <p class="form-error" id="reviewError"></p>
+
+          <button type="submit" class="btn btn-primary review-submit">Submit review</button>
+        </form>
+
+        <div class="review-list" id="reviewList"></div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section content-section" id="contact">
+      <div class="section-heading">
+        <span></span>
+        <div><h2>Let's Connect</h2><p>Have a project or an idea? Let's talk.</p></div>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:jolimarzia17@gmail.com" class="contact-card">
+          <i data-lucide="mail"></i>
+          <div><h3>Email</h3><p>jolimarzia17@gmail.com</p></div>
+        </a>
+
+        <a href="https://wa.me/8801XXXXXXXXX" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <i data-lucide="message-circle"></i>
+          <div><h3>WhatsApp</h3><p>Send me a direct message</p></div>
+        </a>
+
+                <a href="https://www.linkedin.com/in/marzia-joli-004817440" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+          <div><h3>LinkedIn</h3><p>Connect professionally</p></div>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Marzia Begum Joli. All rights reserved.</p>
+      <p>Designed with care <span>♥</span></p>
+    </footer>
+
+  </main>
+</div>
+
+<!-- FLOATING CHAT ICON -->
+<button class="chat-launcher" id="chatLauncher" aria-label="Open AI Assistant">
+  <i data-lucide="message-circle"></i>
+  <span class="online-dot"></span>
+</button>
+
+<!-- CHAT WINDOW -->
+<div class="chat-window" id="chatWindow">
+  <div class="chat-header">
+    <div class="bot-avatar"><i data-lucide="message-circle"></i></div>
+    <div class="chat-title">
+      <strong>MJ · Marzia Joli <span class="online-text">● Online</span></strong>
+      <small>AI Assistant</small>
+    </div>
+    <button id="minimizeChat" aria-label="Minimize"><i data-lucide="minus"></i></button>
+    <button id="closeChat" aria-label="Close"><i data-lucide="x"></i></button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages">
+    <div class="message bot-message">
+      👋 Hello! I'm your AI assistant. How can I help you today?
+    </div>
+    <small class="message-time">Welcome to my portfolio</small>
+
+    <div class="quick-prompts">
+      <button data-question="Services">✦ Services?</button>
+      <button data-question="Projects">▣ Projects?</button>
+      <button data-question="Skills">★ Skills?</button>
+      <button data-question="Contact">✉ Contact?</button>
+    </div>
+  </div>
+
+  <form class="chat-input-area" id="chatForm">
+    <input type="text" id="chatInput" placeholder="Type your message..." autocomplete="off" required>
+    <button type="submit" aria-label="Send message"><i data-lucide="send"></i></button>
+  </form>
+
+  <div class="chat-footer">
+    <i data-lucide="shield-check"></i>
+    Powered by AI · Always here to help
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
